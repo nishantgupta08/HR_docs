@@ -1,0 +1,7 @@
+{
+  "total_examples": 138,
+  "train_examples": 124,
+  "validation_examples": 14,
+  "tokenizer": "mistralai/Mistral-7B-v0.1",
+  "created_from": "data"
+}
